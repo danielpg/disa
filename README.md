@@ -29,4 +29,4 @@ sudo systemctl restart mysql
 mysql -u root -p < app/migrations/disa.sql  
 
 ## DEMO USER WEB
-ados / 1234
+admin / 1234

@@ -17,7 +17,7 @@
 	<?php echo $javascript->link(array('jquery.jCombo.min')); ?>
 	<?php //echo $javascript->link(array('jquery.maskedit')); ?>
 	<?php echo $javascript->link(array('jquery.maskedit')); ?>
-
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<script type="text/javascript">
 	
 		// initialise plugins
@@ -245,7 +245,7 @@
 								<?php if (!($this->params["controller"]=="registros" && $this->params["action"]=="intro")): ?>
 								<ul class="sf-menu">
 								<?php if(Credentials::get("__credentials.Login.role_id")==1): ?>
-								<li><a href="#">Definiciones&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+								<li><a href="#"><i class="fa fa-database"></i> &nbsp; Definiciones&nbsp;</a>
 									<ul>
 										<li><?php echo $this->Html->link(__('Oficinas', true), array('controller' => 'areas', 'action' => 'index')); ?> </li>
 										<li><?php echo $this->Html->link(__('Entidades', true), array('controller' => 'organos', 'action' => 'index')); ?> </li>
@@ -268,13 +268,13 @@
 									</ul>
 								</li>
 								<?php endif; ?>
-								<li><a href="#">Registros</a>
+								<li><a href="#"><i class="fa fa-users"></i> &nbsp; Registros</a>
 									<ul>
 										<li><?php echo $this->Html->link(__('Listado', true), array('controller' => 'registros', 'action' => 'index')); ?></li>
 										<li><?php echo $this->Html->link(__('Nuevo', true), array('controller' => 'registros', 'action' => 'add')); ?></li>
 									</ul>	
 								</li>
-								<li><a href="#">Plazas</a>
+								<li><a href="#"><i class="fa fa-list"></i> &nbsp;Plazas</a>
 									<ul>
 										<li><?php echo $this->Html->link(__('Vacantes', true), array('controller' => 'registros', 'action' => 'vacantes')); ?></li>
 										<li><?php echo $this->Html->link(__('Cubiertas', true), array('controller' => 'registros', 'action' => 'cubiertos')); ?></li>
@@ -282,14 +282,14 @@
 								</li>
 								</li>
 								<?php if(Credentials::get("__credentials.Login.role_id")==1): ?>
-								<li><a href="#">Sistema</a>
+								<li><a href="#"><i class="fa fa-cogs"></i> &nbsp; Sistema</a>
 									<ul>
 										<li><?php echo $this->Html->link(__('Usuarios', true), array('controller' => 'logins', 'action' => 'index')); ?></li>
 										<li><?php echo $this->Html->link(__('Nuevo Usuario', true), array('controller' => 'logins', 'action' => 'add')); ?></li>
 									</ul>	
 								</li>
 								<?php endif; ?>
-								<li><a href="#">Reportes</a>
+								<li><a href="#"><i class="fa fa-folder-open"></i> &nbsp; Reportes</a>
 									<ul>
 										<li><?php echo $this->Html->link('Celebración Día de la Madre-Padre', array('controller' => 'reports', 'action' => 'report1')); ?></li>
 										<li><?php echo $this->Html->link('Celebración Navidad', array('controller' => 'reports', 'action' => 'report2')); ?></li>

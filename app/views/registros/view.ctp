@@ -17,6 +17,7 @@
 	<?php 
 		$div_tabs = "";
 		foreach($cat_docs as $catdoc){
+			if(empty($catdoc["CatDocumento"]["nombre"]))continue;
 		echo "<li><a href='#tabs-".$kk++."'>".$catdoc["CatDocumento"]["nombre"]."<a></li>";
 
 		$div_tabs .= "<div id='tabs-".($kk - 1) ."'>";
@@ -76,6 +77,8 @@ $div_tabs .="	</table></div>";
 
 
 		$div_tabs .="</div>";
+
+
 	} ?>
   </ul>
 
